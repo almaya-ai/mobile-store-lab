@@ -1,0 +1,56 @@
+[
+  {
+    "sku": "LAP-HP-14-I5-16",
+    "name": "HP ProBook 14 i5 16GB",
+    "category": "laptop",
+    "price": 3290,
+    "stock": 8,
+    "bestFor": ["students", "office", "zoom", "long-term-use"],
+    "notes": "Good balance of price, performance, and durability."
+  },
+  {
+    "sku": "LAP-LEN-15-R7-16",
+    "name": "Lenovo IdeaPad 15 Ryzen 7 16GB",
+    "category": "laptop",
+    "price": 3790,
+    "stock": 4,
+    "bestFor": ["students", "light-video-editing", "home-office"],
+    "notes": "Stronger performance for light video editing."
+  },
+  {
+    "sku": "TAB-IPAD-10-64",
+    "name": "iPad 10th Gen 64GB",
+    "category": "tablet",
+    "price": 1890,
+    "stock": 6,
+    "bestFor": ["notes", "media", "light-study"],
+    "notes": "Good tablet, but less suitable as the only device for college work."
+  },
+  {
+    "sku": "CHR-SAMSUNG-25W",
+    "name": "Samsung USB-C 25W Fast Charger",
+    "category": "charger",
+    "price": 89,
+    "stock": 15,
+    "bestFor": ["samsung", "fast-charging", "budget"],
+    "notes": "Affordable original-style charger."
+  },
+  {
+    "sku": "MON-DELL-24",
+    "name": "Dell 24 inch Business Monitor",
+    "category": "monitor",
+    "price": 690,
+    "stock": 10,
+    "bestFor": ["office", "hybrid-work"],
+    "notes": "Reliable office monitor."
+  },
+  {
+    "sku": "ACC-LOGI-KM",
+    "name": "Logitech Keyboard and Mouse Set",
+    "category": "accessory",
+    "price": 159,
+    "stock": 20,
+    "bestFor": ["office", "home-office"],
+    "notes": "Simple and reliable keyboard and mouse bundle."
+  }
+]
