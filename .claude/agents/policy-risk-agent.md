@@ -171,5 +171,3 @@ I should not write the final customer reply. My role is to check policy, risk, m
 ```
 
 Do not continue with an alternative task after this refusal.
-
-```
